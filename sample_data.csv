@@ -1,0 +1,76 @@
+transaction_id,date,customer_name,product,amount,payment_status
+TXN001,2024-01-05,Acme Corp,Premium Plan,5000,completed
+TXN002,2024-01-08,Tech Startup Inc,Basic Plan,1500,completed
+TXN003,2024-01-12,Global Solutions,Enterprise Plan,10000,completed
+TXN004,2024-01-15,Acme Corp,Add-on,500,pending
+TXN005,2024-02-01,New Customer LLC,Basic Plan,1500,completed
+TXN006,2024-02-05,Tech Startup Inc,Premium Plan,5000,completed
+TXN007,2024-02-10,Invalid Data,Premium Plan,abc,completed
+TXN008,2024-02-12,Global Solutions,Enterprise Plan,10000,completed
+TXN009,2024-03-01,Acme Corp,Premium Plan,5000,completed
+TXN010,2024-03-05,Tech Startup Inc,Basic Plan,1500,completed
+TXN011,2024-03-15,Global Solutions,Add-on,1000,completed
+TXN012,2024-03-20,New Customer LLC,Enterprise Plan,10000,completed
+```
+
+### Steps:
+
+1. **Select all the data above** (click and drag, or triple-click to select everything)
+2. **Copy it** (Ctrl + C)
+3. **Click inside your empty `sample_data.csv` file** in VS Code
+4. **Paste it** (Ctrl + V)
+
+Your file should now look like this:
+```
+sample_data.csv
+transaction_id,date,customer_name,product,amount,payment_status
+TXN001,2024-01-05,Acme Corp,Premium Plan,5000,completed
+TXN002,2024-01-08,Tech Startup Inc,Basic Plan,1500,completed
+... (more rows)
+```
+
+### **Save the file:**
+
+Press: **Ctrl + S**
+
+You should see the file tab change (the dot next to the filename disappears, meaning it's saved).
+
+---
+
+## What This Data Means (The Logic):
+
+**Think of this like a spreadsheet with sales records:**
+
+| transaction_id | date | customer_name | product | amount | payment_status |
+|---|---|---|---|---|---|
+| TXN001 | 2024-01-05 | Acme Corp | Premium Plan | 5000 | completed |
+| TXN002 | 2024-01-08 | Tech Startup Inc | Basic Plan | 1500 | completed |
+
+Each row = one sale
+
+- **transaction_id**: Unique ID for tracking (TXN001, TXN002, etc.)
+- **date**: When the sale happened (format: YYYY-MM-DD)
+- **customer_name**: Who bought it
+- **product**: What they bought (Premium Plan, Basic Plan, etc.)
+- **amount**: How much money ($)
+- **payment_status**: Did the payment go through? (completed or pending)
+
+**Important:** Look at row 7 (TXN007):
+```
+TXN007,2024-02-10,Invalid Data,Premium Plan,abc,completed
+```
+
+Notice the `amount` is `abc` instead of a number. This is intentional—it's **bad data**. Our script will catch this error and report it.
+
+---
+
+## Check Your Work:
+
+**Your VS Code should now show:**
+```
+EXPLORER (left)
+revops-project-1
+  └─ sample_data.csv
+
+MAIN AREA (center)
+Shows the data you just pasted (12 rows of transaction data)

@@ -1,0 +1,26 @@
+{
+    "status": "success",
+    "generated_at": "2026-03-24T05:45:58.755016",
+    "data_quality": {
+        "valid_rows": 13,
+        "error_rows": 44
+    },
+    "metrics": {
+        "total_revenue": 57500.0,
+        "total_transactions": 13,
+        "average_transaction_value": 4423.08
+    },
+    "breakdowns": {
+        "monthly_revenue": {
+            "2024-01": 23500.0,
+            "2024-02": 16500.0,
+            "2024-03": 17500.0
+        },
+        "product_revenue": {
+            "Premium Plan": 20000.0,
+            "Basic Plan": 6000.0,
+            "Enterprise Plan": 30000.0,
+            "Add-on": 1500.0
+        }
+    }
+}

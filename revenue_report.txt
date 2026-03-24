@@ -1,0 +1,74 @@
+============================================================
+                REVENUE DATA ANALYSIS REPORT                
+============================================================
+
+--- DATA QUALITY SUMMARY -----------------------------------
+Total Rows Processed: 57
+Valid Transactions:   13
+Errors Found:         44
+
+--- KEY REVENUE METRICS ------------------------------------
+Total Revenue:        $57,500.00
+Total Transactions:   13
+Average Value:        $4,423.08
+
+--- REVENUE BY MONTH ---------------------------------------
+2024-01: $23,500.00
+2024-02: $16,500.00
+2024-03: $17,500.00
+
+--- REVENUE BY PRODUCT -------------------------------------
+Add-on                   : $1,500.00
+Basic Plan               : $6,000.00
+Enterprise Plan          : $30,000.00
+Premium Plan             : $20,000.00
+
+--- ERROR DETAILS ------------------------------------------
+Row 8: Invalid amount 'abc'. Must be a number.
+Row 14: Missing columns. Expected at least 6 columns, found 1.
+Row 16: Missing columns. Expected at least 6 columns, found 1.
+Row 18: Missing columns. Expected at least 6 columns, found 2.
+Row 19: Missing columns. Expected at least 6 columns, found 1.
+Row 20: Missing columns. Expected at least 6 columns, found 1.
+Row 21: Missing columns. Expected at least 6 columns, found 1.
+Row 23: Missing columns. Expected at least 6 columns, found 1.
+Row 24: Missing columns. Expected at least 6 columns, found 1.
+Row 25: Missing columns. Expected at least 6 columns, found 1.
+Row 26: Invalid date format 'date'. Expected YYYY-MM-DD. | Invalid amount 'amount'. Must be a number.
+Row 29: Missing columns. Expected at least 6 columns, found 1.
+Row 30: Missing columns. Expected at least 6 columns, found 1.
+Row 32: Missing columns. Expected at least 6 columns, found 1.
+Row 34: Missing columns. Expected at least 6 columns, found 1.
+Row 36: Missing columns. Expected at least 6 columns, found 2.
+Row 38: Missing columns. Expected at least 6 columns, found 1.
+Row 40: Missing columns. Expected at least 6 columns, found 1.
+Row 42: Missing columns. Expected at least 6 columns, found 1.
+Row 44: Missing columns. Expected at least 6 columns, found 1.
+Row 45: Missing columns. Expected at least 6 columns, found 1.
+Row 46: Missing columns. Expected at least 6 columns, found 1.
+Row 47: Missing columns. Expected at least 6 columns, found 1.
+Row 49: Missing columns. Expected at least 6 columns, found 1.
+Row 51: Missing columns. Expected at least 6 columns, found 3.
+Row 52: Missing columns. Expected at least 6 columns, found 1.
+Row 53: Missing columns. Expected at least 6 columns, found 1.
+Row 54: Missing columns. Expected at least 6 columns, found 3.
+Row 55: Missing columns. Expected at least 6 columns, found 1.
+Row 56: Missing columns. Expected at least 6 columns, found 1.
+Row 58: Missing columns. Expected at least 6 columns, found 1.
+Row 59: Missing columns. Expected at least 6 columns, found 1.
+Row 60: Invalid amount 'abc'. Must be a number.
+Row 61: Missing columns. Expected at least 6 columns, found 1.
+Row 63: Missing columns. Expected at least 6 columns, found 1.
+Row 65: Missing columns. Expected at least 6 columns, found 1.
+Row 67: Missing columns. Expected at least 6 columns, found 1.
+Row 69: Missing columns. Expected at least 6 columns, found 1.
+Row 70: Missing columns. Expected at least 6 columns, found 1.
+Row 71: Missing columns. Expected at least 6 columns, found 1.
+Row 72: Missing columns. Expected at least 6 columns, found 1.
+Row 73: Missing columns. Expected at least 6 columns, found 1.
+Row 75: Missing columns. Expected at least 6 columns, found 1.
+Row 76: Missing columns. Expected at least 6 columns, found 1.
+
+============================================================
+                       END OF REPORT                        
+============================================================
